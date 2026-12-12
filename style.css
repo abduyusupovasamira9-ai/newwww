@@ -372,3 +372,36 @@ a {
     flex-wrap: wrap;
   }
 }
+.footer__right > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer__right input {
+  padding: 12px 16px;
+  border-radius: 22px;
+  border: none;
+  font-size: 13px;
+}
+
+.footer__btn {
+  background-color: #f3603c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 12px 24px;
+  border-radius: 22px;
+  display: inline-block;
+}
+@media (max-width: 768px) {
+  .footer__right > div {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .footer__right input {
+    width: 100%;
+    max-width: 260px;
+  }
+}
